@@ -1,7 +1,7 @@
 #Data 410/610
 #HW for Installing Python
-#Place this file in a folder with one of the .pyc files
-#provided for this lesson.
+#Place this file in a folder with one (or all) of the .pyc files
+#provided for this lesson. (I've included various versions to match yours!)
 #Run this file. Do what it says.
 
 import os
